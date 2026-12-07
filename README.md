@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://vineesha-portfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-38bdf8?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio">
+  <a href="https://vineesha-portfolio.pages.dev/">
+    <img src="https://img.shields.io/badge/Portfolio-38bdf8?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portfolio">
   </a>
   <a href="https://www.linkedin.com/in/vineeshaalbert/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
@@ -94,13 +94,13 @@
 | [Loan Management](https://github.com/vineesha-dev0912/LoanManagement-ng) | An Angular front-end for managing loans, applicants, and repayment schedules, with component-driven screens and API integration. | TypeScript · Angular |
 | [Student Record Web App](https://github.com/vineesha-dev0912/StudentRecordWebApp-Solution) | A web application for maintaining student records with create, read, update, and delete operations backed by a SQL database. | C# · ASP.NET · SQL |
 
-> 🌐 See more on my **[Portfolio](https://vineesha-portfolio.netlify.app/)**.
+> 🌐 See more on my **[Portfolio](https://vineesha-portfolio.pages.dev/)**.
 
 ---
 
 ## 📫 Let's Connect
 
-- 🌐 Portfolio: **[vineesha-portfolio.netlify.app](https://vineesha-portfolio.netlify.app/)**
+- 🌐 Portfolio: **[vineesha-portfolio.pages.dev](https://vineesha-portfolio.pages.dev/)**
 - 💼 LinkedIn: **[in/vineeshaalbert](https://www.linkedin.com/in/vineeshaalbert/)**
 - 📧 Email: **[vineesha073@gmail.com](mailto:vineesha073@gmail.com)**
 
