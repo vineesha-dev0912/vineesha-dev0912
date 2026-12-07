@@ -84,10 +84,12 @@
 
 ---
 
-## 🚀 Open-Source & Personal Projects
+## 🚀 Team & Personal Projects
 
 | Project | Description | Tech |
 | ------- | ----------- | ---- |
+| [MediCare Management API](https://github.com/vineesha-dev0912/MediCareCMSWebApi-Solution) (team project) | A clinic management Web API built by a team, with role-based endpoints for admin, receptionist, doctor, pharmacist and lab staff. My part: staff, department and doctor management, the users service and reception appointments. | ASP.NET Core 8 · EF Core · JWT · SQL Server |
+| [MediCare Management UI](https://github.com/vineesha-dev0912/MediCareCMS-ng) (team project) | An Angular 14 front-end for the same system, with portals for admin, receptionist, doctor, lab and pharmacy staff. My part: the admin module, navigation bar and login, toasts and styling. | Angular 14 · TypeScript · Bootstrap |
 | [Clinical Management System](https://github.com/vineesha-dev0912/ClinicalManagementSystem) | A clinic management web app with role-based sign-in and an admin area for managing clinic staff accounts (work in progress). | ASP.NET Core MVC · SQL Server |
 | [Employee Management API](https://github.com/vineesha-dev0912/EmployeeManagementSystem) | A REST API for managing employees in a controller, service and repository layout, with EF Core and Swagger documentation. | ASP.NET Core · EF Core · SQL Server |
 | [Asset Management API](https://github.com/vineesha-dev0912/AMSWebApi-Solution) | A REST API for assets and purchase orders with JWT login and Swagger documentation. | ASP.NET Core · EF Core · JWT · SQL Server |
