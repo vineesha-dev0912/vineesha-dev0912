@@ -88,11 +88,11 @@
 
 | Project | Description | Tech |
 | ------- | ----------- | ---- |
-| [Clinical Management System](https://github.com/vineesha-dev0912/ClinicalManagementSystem) | A hospital management platform for patient registration, medical history, appointment scheduling, and billing — built with a clean separation between the Web API and the Angular UI. | ASP.NET Core · Angular · SQL Server |
-| [Employee Management System](https://github.com/vineesha-dev0912/EmployeeManagementSystem) | An internal tool for managing employees, departments, and role-based access, with full CRUD workflows over a RESTful C# Web API and an Angular front-end with reactive forms. | C# · Angular · Web API |
-| [Appointment Management API](https://github.com/vineesha-dev0912/AMSWebApi-Solution) | A RESTful Web API for booking, rescheduling, and tracking appointments — covering endpoint design, data modeling, and status handling with proper HTTP semantics. | ASP.NET Core · C# · SQL Server |
-| [Loan Management](https://github.com/vineesha-dev0912/LoanManagement-ng) | An Angular front-end for managing loans, applicants, and repayment schedules, with component-driven screens and API integration. | TypeScript · Angular |
-| [Student Record Web App](https://github.com/vineesha-dev0912/StudentRecordWebApp-Solution) | A web application for maintaining student records with create, read, update, and delete operations backed by a SQL database. | C# · ASP.NET · SQL |
+| [Clinical Management System](https://github.com/vineesha-dev0912/ClinicalManagementSystem) | A clinic management web app with role-based sign-in and an admin area for managing clinic staff accounts (work in progress). | ASP.NET Core MVC · SQL Server |
+| [Employee Management API](https://github.com/vineesha-dev0912/EmployeeManagementSystem) | A REST API for managing employees in a controller, service and repository layout, with EF Core and Swagger documentation. | ASP.NET Core · EF Core · SQL Server |
+| [Asset Management API](https://github.com/vineesha-dev0912/AMSWebApi-Solution) | A REST API for assets and purchase orders with JWT login and Swagger documentation. | ASP.NET Core · EF Core · JWT · SQL Server |
+| [Loan Management](https://github.com/vineesha-dev0912/LoanManagement-ng) | An Angular 14 front-end for a role-based loan system, with areas for administrators, loan officers and customers (in progress). | TypeScript · Angular |
+| [Student Record Web App](https://github.com/vineesha-dev0912/StudentRecordWebApp-Solution) | An MVC app for managing student marks, with separate invigilator and student sign-ins, using ADO.NET and SQL Server. | C# · ASP.NET Core MVC · SQL |
 
 > 🌐 See more on my **[Portfolio](https://vineesha-portfolio.pages.dev/)**.
 
